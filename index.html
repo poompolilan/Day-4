@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Cards App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Team Profile Manager</h1>
+            <p class="subtitle">Create and manage your team profiles</p>
+        </header>
+        
+        <div class="controls">
+            <button id="createCardBtn" class="btn primary">
+                <span>+</span> Create Card
+            </button>
+        </div>
+        
+        <div id="cardsContainer" class="cards-container"></div>
+        
+        <footer>
+            <p>Total cards: <span id="cardCount">0</span></p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
